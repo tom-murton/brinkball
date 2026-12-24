@@ -18,3 +18,10 @@ Use the helper's final `PHYSICAL_IPHONE_TESTS_PASSED` or
 from XCTest's potentially misleading `Executed 0 tests` footer. If the scheme has no
 test action or tests, report that limitation rather than treating build success as test
 coverage.
+
+## Launch performance
+
+For launch-affecting changes and before release, install a development- or ad hoc-signed Release build on the
+iPhone SE test device and run `~/GitHub/build-an-app/scripts/benchmark-launch.sh com.tommurton.brinkball`.
+Compare with a matching Release baseline under the same conditions and record the result.
+See `~/GitHub/build-an-app/docs/launch-performance.md` for the procedure.
